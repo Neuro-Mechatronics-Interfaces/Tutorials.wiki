@@ -9,7 +9,7 @@
 * [Statistics](Home#Statistics)
 
 **[Techniques](Home#Techniques)**
-* [Tasks](Home#Behavioral-Tasks)
+* [Tasks](#Behavioral-Tasks)
 * [Coding](Home#Coding)
 * [Histology](Home#Histology)
 * [Stimulation](Home#Stimulation)
