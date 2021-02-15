@@ -1,15 +1,15 @@
 ## Shortcuts ##
-**[Neuro](Home#Neuroscience)**
-* [Anatomy](Home#Neuroanatomy)
-* [Physiology](Home#Neurophysiology)
+**[Neuro](#Neuroscience)**
+* [Anatomy](#Neuroanatomy)
+* [Physiology](#Neurophysiology)
 
 **[Math](Home#Math)**
-* [Applied](Home#Applied-Math)
-* [Signal Processing](Home#Signal-Processing)
-* [Statistics](Home#Statistics)
+* [Applied](#Applied-Math)
+* [Signal Processing](#Signal-Processing)
+* [Statistics](#Statistics)
 
-**[Techniques](Home#Techniques)**
+**[Techniques](#Techniques)**
 * [Tasks](#Behavioral-Tasks)
-* [Coding](Home#Coding)
-* [Histology](Home#Histology)
-* [Stimulation](Home#Stimulation)
+* [Coding](#Coding)
+* [Histology](#Histology)
+* [Stimulation](#Stimulation)
